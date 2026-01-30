@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sube de nivel investigando</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #ffffff;
+      color: #333;
+    }
+    header {
+      background: #ff7a00;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 { margin: 0; font-size: 2rem; }
+    header p { margin-top: 10px; font-size: 1rem; }
+
+    section { padding: 50px 20px; max-width: 900px; margin: auto; }
+
+    .level {
+      border: 2px solid #ff7a00;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 25px;
+    }
+
+    .level h2 { color: #ff7a00; margin-top: 0; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card span { font-size: 2rem; display: block; margin-bottom: 10px; }
+
+    footer {
+      background: #f2f2f2;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #ff7a00;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎮 Sube de nivel investigando</h1>
+    <p>Descubre cómo los libros son el primer paso de toda investigación científica</p>
+  </header>
+
+  <section class="level">
+    <h2>Nivel 1: El libro como inicio</h2>
+    <p>Todo investigador comienza con una pregunta, y toda pregunta nace de la lectura. Los libros contienen teorías, ideas y datos que impulsan el conocimiento.</p>
+  </section>
+
+  <section class="level">
+    <h2>Nivel 2: Power-ups del conocimiento</h2>
+    <div class="grid">
+      <div class="card">
+        <span>🔍</span>
+        <h3>Investigar</h3>
+        <p>Los libros son fuentes confiables para encontrar información y antecedentes.</p>
+      </div>
+      <div class="card">
+        <span>🧠</span>
+        <h3>Analizar</h3>
+        <p>La lectura desarrolla pensamiento crítico y capacidad de análisis.</p>
+      </div>
+      <div class="card">
+        <span>🧪</span>
+        <h3>Experimentar</h3>
+        <p>El conocimiento leído se transforma en hipótesis y pruebas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="level">
+    <h2>Nivel 3: Del libro al descubrimiento</h2>
+    <p><strong>Libro → Pregunta → Investigación → Descubrimiento</strong></p>
+    <p>La lectura no termina en el papel, continúa en la ciencia, la innovación y el futuro.</p>
+  </section>
+
+  <section class="level">
+    <h2>Recomendaciones de lectura</h2>
+    <ul>
+      <li>📘 Ciencia y pensamiento crítico</li>
+      <li>📗 Métodos de investigación</li>
+      <li>📙 Innovación y creatividad</li>
+      <li>📕 Tecnología y sociedad</li>
+    </ul>
+    <a href="#" class="btn">Explorar libros</a>
+  </section>
+
+  <footer>
+    <p><strong>Leer también es investigar. Investigar también es jugar en serio.</strong></p>
+    <p>Experiencia QR – Stand Gamer Librería</p>
+  </footer>
+
+</body>
+</html>
+
+    
